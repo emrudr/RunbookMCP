@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "runbookmcp": {
+      "command": "/ABSOLUTE/PATH/TO/RunbookMCP/.venv/bin/python",
+      "args": [
+        "-m",
+        "mcp_server.server"
+      ],
+      "cwd": "/ABSOLUTE/PATH/TO/RunbookMCP",
+      "env": {
+        "DATABASE_URL": "postgresql+psycopg2://runbook:runbook@localhost:5432/runbookmcp",
+        "REDIS_URL": "redis://localhost:6379/0",
+        "ANTHROPIC_API_KEY": "sk-ant-REPLACE_ME"
+      }
+    }
+  }
+}
